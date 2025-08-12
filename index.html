@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rock, Paper, Scissors</h1>
+        <div id="settings">
+            <div>
+                <label for="player-name">Your Name:</label>
+                <input type="text" id="player-name" maxlength="12" placeholder="Player" />
+            </div>
+            <div>
+                <label for="avatar-select">Avatar:</label>
+                <select id="avatar-select">
+                    <option value="😀">😀</option>
+                    <option value="😎">😎</option>
+                    <option value="🦸">🦸</option>
+                    <option value="👽">👽</option>
+                    <option value="🐱">🐱</option>
+                    <option value="🧑‍💻">🧑‍💻</option>
+                </select>
+            </div>
+            <div>
+                <label for="theme-switch">Theme:</label>
+                <select id="theme-switch">
+                    <option value="colorful">Colorful</option>
+                    <option value="dark">Dark</option>
+                    <option value="light">Light</option>
+                </select>
+            </div>
+            <div>
+                <label for="ai-difficulty">AI Difficulty:</label>
+                <select id="ai-difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+        </div>
+        <div class="score-board">
+            <div class="score-side">
+                <div id="user-label"><span id="avatar">😀</span> <span id="player-label">User</span></div>
+                <span class="score-value" id="user-score">0</span>
+            </div>
+            <div class="score-separator">:</div>
+            <div class="score-side">
+                <div id="computer-label">🤖 Computer</div>
+                <span class="score-value" id="computer-score">0</span>
+            </div>
+        </div>
+        <div class="reset-row">
+            <button id="reset-btn">Reset Game</button>
+        </div>
+        <div class="choices">
+            <button class="choice" id="rock">
+                <span class="emoji" role="img" aria-label="Rock">🪨</span>
+                <div class="label">Rock</div>
+            </button>
+            <button class="choice" id="paper">
+                <span class="emoji" role="img" aria-label="Paper">📄</span>
+                <div class="label">Paper</div>
+            </button>
+            <button class="choice" id="scissors">
+                <span class="emoji" role="img" aria-label="Scissors">✂️</span>
+                <div class="label">Scissors</div>
+            </button>
+        </div>
+        <div id="show-choices">
+            <div class="show-choice" id="user-show">
+                <span class="show-label">You:</span>
+                <span class="show-emoji" id="user-emoji">❔</span>
+            </div>
+            <div class="show-choice" id="computer-show">
+                <span class="show-label">Computer:</span>
+                <span class="show-emoji" id="computer-emoji">❔</span>
+            </div>
+        </div>
+        <p id="result">Make your move!</p>
+            <div id="stats" class="compact-stats">
+                <span class="compact-stat" id="round-info">🔢 <span class="stat-value">1</span></span>
+                <span class="compact-stat" id="win-info">🏆 <span class="stat-value">0</span></span>
+                <span class="compact-stat" id="draw-info">🤝 <span class="stat-value">0</span></span>
+                <span class="compact-stat" id="lose-info">💔 <span class="stat-value">0</span></span>
+                <span class="compact-stat" id="highscore-info">⭐ <span class="stat-value">0</span></span>
+            </div>
+            <canvas id="confetti-canvas" style="position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:999;display:none;"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
